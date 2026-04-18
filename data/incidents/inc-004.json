@@ -1,0 +1,23 @@
+{
+  "incident_id": "inc-004",
+  "service": "checkout-api",
+  "environment": "dev",
+  "metrics_window": {
+    "cpu_utilization": { "values": [46, 47, 49, 51, 53] },
+    "memory_utilization": { "values": [52, 52, 53, 53, 54] },
+    "p95_latency_ms": { "values": [140, 170, 230, 320, 410] },
+    "request_count": { "values": [1020, 1000, 1015, 990, 1005] },
+    "error_rate_pct": { "values": [1.0, 1.2, 1.6, 2.1, 2.5] },
+    "db_latency_ms": { "values": [24, 35, 51, 78, 115] }
+  },
+  "alarm_context": {
+    "alarm_name": "DatabaseLatencyHigh",
+    "triggered": true,
+    "trigger_reason": "p95 latency and database latency increased together while traffic remained stable"
+  },
+  "ground_truth": {
+    "scenario": "db_latency_bottleneck",
+    "expected_severity": "high",
+    "expected_root_cause": "db_bottleneck"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "incident_id": "inc-003",
+  "service": "checkout-api",
+  "environment": "dev",
+  "metrics_window": {
+    "cpu_utilization": { "values": [42, 45, 47, 50, 54] },
+    "memory_utilization": { "values": [48, 56, 64, 73, 84] },
+    "p95_latency_ms": { "values": [125, 132, 148, 176, 215] },
+    "request_count": { "values": [980, 1005, 995, 1010, 990] },
+    "error_rate_pct": { "values": [0.7, 0.9, 1.1, 1.8, 2.9] },
+    "db_latency_ms": { "values": [19, 20, 21, 22, 24] }
+  },
+  "alarm_context": {
+    "alarm_name": "RisingMemoryPressure",
+    "triggered": true,
+    "trigger_reason": "Memory utilization increased continuously while traffic stayed near baseline"
+  },
+  "ground_truth": {
+    "scenario": "memory_leak",
+    "expected_severity": "medium",
+    "expected_root_cause": "memory_leak"
+  }
+}

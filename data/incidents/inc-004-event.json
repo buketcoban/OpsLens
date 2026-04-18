@@ -1,0 +1,9 @@
+{
+  "source": "opslens.simulator",
+  "detail_type": "monitoring.incident.detected",
+  "detail": {
+    "incident_id": "inc-004",
+    "service": "checkout-api",
+    "environment": "dev"
+  }
+}

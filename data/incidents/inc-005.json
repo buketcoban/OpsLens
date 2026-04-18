@@ -1,0 +1,23 @@
+{
+  "incident_id": "inc-005",
+  "service": "checkout-api",
+  "environment": "dev",
+  "metrics_window": {
+    "cpu_utilization": { "values": [38, 44, 61, 79, 83] },
+    "memory_utilization": { "values": [49, 49, 50, 50, 51] },
+    "p95_latency_ms": { "values": [122, 124, 126, 127, 128] },
+    "request_count": { "values": [970, 965, 980, 975, 972] },
+    "error_rate_pct": { "values": [0.8, 0.8, 0.9, 0.9, 0.9] },
+    "db_latency_ms": { "values": [18, 18, 19, 19, 19] }
+  },
+  "alarm_context": {
+    "alarm_name": "HighCPUOnly",
+    "triggered": true,
+    "trigger_reason": "CPU increased sharply but latency, request volume, and error rate stayed near baseline"
+  },
+  "ground_truth": {
+    "scenario": "false_positive_cpu_spike",
+    "expected_severity": "low",
+    "expected_root_cause": "false_positive"
+  }
+}

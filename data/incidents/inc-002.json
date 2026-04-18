@@ -1,0 +1,23 @@
+{
+  "incident_id": "inc-002",
+  "service": "checkout-api",
+  "environment": "dev",
+  "metrics_window": {
+    "cpu_utilization": { "values": [44, 47, 63, 79, 86] },
+    "memory_utilization": { "values": [51, 52, 53, 54, 55] },
+    "p95_latency_ms": { "values": [130, 150, 170, 210, 260] },
+    "request_count": { "values": [1000, 980, 1020, 1010, 995] },
+    "error_rate_pct": { "values": [0.9, 1.2, 2.8, 5.6, 8.4] },
+    "db_latency_ms": { "values": [20, 21, 21, 22, 23] }
+  },
+  "alarm_context": {
+    "alarm_name": "HighErrorRateAfterRelease",
+    "triggered": true,
+    "trigger_reason": "Error rate increased sharply while request volume stayed near baseline"
+  },
+  "ground_truth": {
+    "scenario": "bad_deployment",
+    "expected_severity": "high",
+    "expected_root_cause": "bad_deployment"
+  }
+}

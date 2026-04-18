@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: opslens-config
+data:
+  APP_NAME: "OpsLens"
+  APP_ENV: "dev"
+  APP_PORT: "8000"
+  AWS_REGION: "us-east-1"
+  AWS_ENDPOINT_URL: "http://host.docker.internal:4566"
+  REPORTS_BUCKET: "opslens-reports"
+  INCIDENTS_BUCKET: "opslens-incidents"
+  OLLAMA_BASE_URL: "http://host.docker.internal:11434"
+  OLLAMA_MODEL: "qwen2.5:7b-instruct"

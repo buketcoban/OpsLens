@@ -1,0 +1,23 @@
+{
+  "incident_id": "inc-006",
+  "service": "reporting-worker",
+  "environment": "dev",
+  "metrics_window": {
+    "cpu_utilization": { "values": [22, 28, 74, 81, 30] },
+    "memory_utilization": { "values": [35, 36, 42, 44, 36] },
+    "p95_latency_ms": { "values": [90, 92, 95, 94, 91] },
+    "request_count": { "values": [120, 118, 121, 119, 122] },
+    "error_rate_pct": { "values": [0.2, 0.2, 0.3, 0.2, 0.2] },
+    "db_latency_ms": { "values": [12, 12, 13, 13, 12] }
+  },
+  "alarm_context": {
+    "alarm_name": "ScheduledBatchCPU",
+    "triggered": true,
+    "trigger_reason": "Short-lived CPU increase during scheduled internal batch window"
+  },
+  "ground_truth": {
+    "scenario": "scheduled_cron_spike",
+    "expected_severity": "low",
+    "expected_root_cause": "scheduled_batch_job"
+  }
+}
